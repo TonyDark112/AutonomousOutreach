@@ -1,0 +1,35 @@
+2026/07/14-15:35:32.783 25aa0 Reusing MANIFEST D:\New_folder\autonomous_outreach\User_Data\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/14-15:35:32.783 25aa0 Recovering log #3
+2026/07/14-15:35:32.802 25aa0 Reusing old log D:\New_folder\autonomous_outreach\User_Data\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/000003.log 
+2026/07/14-15:35:38.253 276d8 Level-0 table #5: started
+2026/07/14-15:35:38.269 276d8 Level-0 table #5: 1658301 bytes OK
+2026/07/14-15:35:38.272 276d8 Delete type=0 #3
+2026/07/14-15:35:38.935 276d8 Level-0 table #7: started
+2026/07/14-15:35:38.955 276d8 Level-0 table #7: 1993099 bytes OK
+2026/07/14-15:35:38.957 276d8 Delete type=0 #4
+2026/07/14-15:35:38.959 276d8 Compacting 1@1 + 1@2 files
+2026/07/14-15:35:38.995 276d8 Generated table #8@1: 10149 keys, 2126154 bytes
+2026/07/14-15:35:39.002 276d8 Generated table #9@1: 5433 keys, 404046 bytes
+2026/07/14-15:35:39.002 276d8 Compacted 1@1 + 1@2 files => 2530200 bytes
+2026/07/14-15:35:39.003 276d8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/07/14-15:35:40.614 27460 Level-0 table #11: started
+2026/07/14-15:35:40.631 27460 Level-0 table #11: 1729609 bytes OK
+2026/07/14-15:35:40.633 27460 Delete type=2 #5
+2026/07/14-15:35:40.633 27460 Delete type=0 #6
+2026/07/14-15:35:40.633 27460 Delete type=2 #7
+2026/07/14-15:35:40.646 276d8 Compacting 1@1 + 2@2 files
+2026/07/14-15:35:40.663 276d8 Generated table #12@1: 8031 keys, 2123257 bytes
+2026/07/14-15:35:40.675 276d8 Generated table #13@1: 7883 keys, 846178 bytes
+2026/07/14-15:35:40.675 276d8 Compacted 1@1 + 2@2 files => 2969435 bytes
+2026/07/14-15:35:40.676 276d8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/07/14-15:35:40.676 276d8 Delete type=2 #8
+2026/07/14-15:35:40.676 276d8 Delete type=2 #9
+2026/07/14-15:35:40.676 276d8 Delete type=2 #11
+2026/07/14-15:35:42.361 25aa0 Level-0 table #15: started
+2026/07/14-15:35:42.375 25aa0 Level-0 table #15: 2160089 bytes OK
+2026/07/14-15:35:42.377 25aa0 Delete type=0 #10
+2026/07/14-15:35:42.398 276d8 Compacting 1@1 + 2@2 files
+2026/07/14-15:35:42.415 276d8 Generated table #16@1: 10038 keys, 2140312 bytes
+2026/07/14-15:35:42.429 276d8 Generated table #17@1: 8274 keys, 1903830 bytes
+2026/07/14-15:35:42.429 276d8 Compacted 1@1 + 2@2 files => 4044142 bytes
+2026/07/14-15:35:42.432 276d8 compacted to: files[ 0 0 2 0 0 0 0 ]
